@@ -1,0 +1,18 @@
+coins:
+  - coin_id: bitcoin
+    name: Bitcoin (BTC)
+    high_target: 70000
+    low_target: 60000        # was 55000 — closer to current $67,050
+    pct_change_alert: 5.0
+
+  - coin_id: ethereum
+    name: Ethereum (ETH)
+    high_target: 2200
+    low_target: 1800         # was 2800 — current price is $1,948
+    pct_change_alert: 5.0
+
+  - coin_id: solana
+    name: Solana (SOL)
+    high_target: 100
+    low_target: 70            # was 120 — current price is $82
+    pct_change_alert: 7.0

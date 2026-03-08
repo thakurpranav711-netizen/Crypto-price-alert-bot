@@ -1,0 +1,20 @@
+# ───────────────────────────────────────────
+# Global Bot Settings
+# ───────────────────────────────────────────
+
+# How often (in seconds) the bot checks prices
+check_interval: 60
+
+# Base fiat currency for price comparison
+# Supported: usd, eur, gbp, inr, etc (CoinGecko codes)
+vs_currency: usd
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+log_level: INFO
+
+# Cooldown in seconds — suppress duplicate alerts for the same coin
+# within this window so you don't get spammed
+alert_cooldown: 300
+
+# Include 24h change data from CoinGecko in the alert message
+include_24h_change: true

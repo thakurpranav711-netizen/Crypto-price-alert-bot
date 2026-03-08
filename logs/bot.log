@@ -1,0 +1,236 @@
+2026-03-08 09:28:03 | INFO     | crypto_bot | ==================================================
+2026-03-08 09:28:03 | INFO     | crypto_bot | Crypto Price Alert Bot starting up …
+2026-03-08 09:28:03 | INFO     | crypto_bot | Tracking 3 coin(s): ['bitcoin', 'ethereum', 'solana']
+2026-03-08 09:28:03 | INFO     | crypto_bot | Check interval: 60s
+2026-03-08 09:28:03 | INFO     | crypto_bot | ==================================================
+2026-03-08 09:28:08 | INFO     | crypto_bot | Fetching prices … (2026-03-08 03:58:08 UTC)
+2026-03-08 09:28:09 | INFO     | crypto_bot |   bitcoin: $67,050.00  (24h: -1.57%)
+2026-03-08 09:28:09 | INFO     | crypto_bot |   ethereum: $1,948.73  (24h: -1.59%)
+2026-03-08 09:28:09 | INFO     | crypto_bot |   solana: $82.40  (24h: -2.45%)
+2026-03-08 09:28:09 | WARNING  | crypto_bot | ALERT [LOW] Ethereum (ETH) @ $1,948.73
+2026-03-08 09:28:09 | WARNING  | crypto_bot | ALERT [LOW] Solana (SOL) @ $82.40
+2026-03-08 09:29:10 | INFO     | crypto_bot | Fetching prices … (2026-03-08 03:59:10 UTC)
+2026-03-08 09:29:11 | INFO     | crypto_bot |   bitcoin: $67,040.00  (24h: -1.58%)
+2026-03-08 09:29:11 | INFO     | crypto_bot |   ethereum: $1,948.34  (24h: -1.61%)
+2026-03-08 09:29:11 | INFO     | crypto_bot |   solana: $82.40  (24h: -2.46%)
+2026-03-08 09:29:11 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:30:11 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:00:11 UTC)
+2026-03-08 09:30:12 | INFO     | crypto_bot |   bitcoin: $67,043.00  (24h: -1.58%)
+2026-03-08 09:30:12 | INFO     | crypto_bot |   ethereum: $1,948.38  (24h: -1.61%)
+2026-03-08 09:30:12 | INFO     | crypto_bot |   solana: $82.40  (24h: -2.46%)
+2026-03-08 09:30:12 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:31:18 | INFO     | crypto_bot | ==================================================
+2026-03-08 09:31:18 | INFO     | crypto_bot | Crypto Price Alert Bot starting up …
+2026-03-08 09:31:18 | INFO     | crypto_bot | Tracking 3 coin(s): ['bitcoin', 'ethereum', 'solana']
+2026-03-08 09:31:18 | INFO     | crypto_bot | Check interval: 60s
+2026-03-08 09:31:18 | INFO     | crypto_bot | ==================================================
+2026-03-08 09:31:19 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:01:19 UTC)
+2026-03-08 09:31:20 | INFO     | crypto_bot |   bitcoin: $67,037.00  (24h: -1.59%)
+2026-03-08 09:31:20 | INFO     | crypto_bot |   ethereum: $1,948.22  (24h: -1.62%)
+2026-03-08 09:31:20 | INFO     | crypto_bot |   solana: $82.40  (24h: -2.46%)
+2026-03-08 09:31:20 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:32:20 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:02:20 UTC)
+2026-03-08 09:32:20 | INFO     | crypto_bot |   bitcoin: $67,007.00  (24h: -1.63%)
+2026-03-08 09:32:20 | INFO     | crypto_bot |   ethereum: $1,947.75  (24h: -1.64%)
+2026-03-08 09:32:20 | INFO     | crypto_bot |   solana: $82.38  (24h: -2.47%)
+2026-03-08 09:32:20 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:33:20 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:03:20 UTC)
+2026-03-08 09:33:21 | INFO     | crypto_bot |   bitcoin: $66,995.00  (24h: -1.65%)
+2026-03-08 09:33:21 | INFO     | crypto_bot |   ethereum: $1,947.27  (24h: -1.67%)
+2026-03-08 09:33:21 | INFO     | crypto_bot |   solana: $82.38  (24h: -2.48%)
+2026-03-08 09:33:21 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:34:21 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:04:21 UTC)
+2026-03-08 09:34:22 | INFO     | crypto_bot |   bitcoin: $66,967.00  (24h: -1.69%)
+2026-03-08 09:34:22 | INFO     | crypto_bot |   ethereum: $1,946.81  (24h: -1.69%)
+2026-03-08 09:34:22 | INFO     | crypto_bot |   solana: $82.37  (24h: -2.49%)
+2026-03-08 09:34:22 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:35:22 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:05:22 UTC)
+2026-03-08 09:35:22 | INFO     | crypto_bot |   bitcoin: $66,954.00  (24h: -1.71%)
+2026-03-08 09:35:22 | INFO     | crypto_bot |   ethereum: $1,947.23  (24h: -1.67%)
+2026-03-08 09:35:22 | INFO     | crypto_bot |   solana: $82.35  (24h: -2.51%)
+2026-03-08 09:35:22 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:36:22 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:06:22 UTC)
+2026-03-08 09:36:23 | INFO     | crypto_bot |   bitcoin: $66,960.00  (24h: -1.7%)
+2026-03-08 09:36:23 | INFO     | crypto_bot |   ethereum: $1,947.48  (24h: -1.66%)
+2026-03-08 09:36:23 | INFO     | crypto_bot |   solana: $82.36  (24h: -2.5%)
+2026-03-08 09:36:23 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:37:23 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:07:23 UTC)
+2026-03-08 09:37:23 | INFO     | crypto_bot |   bitcoin: $66,998.00  (24h: -1.35%)
+2026-03-08 09:37:23 | INFO     | crypto_bot |   ethereum: $1,948.98  (24h: -1.07%)
+2026-03-08 09:37:23 | INFO     | crypto_bot |   solana: $82.38  (24h: -2.34%)
+2026-03-08 09:37:23 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:38:23 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:08:23 UTC)
+2026-03-08 09:38:24 | INFO     | crypto_bot |   bitcoin: $67,003.00  (24h: -1.35%)
+2026-03-08 09:38:24 | INFO     | crypto_bot |   ethereum: $1,949.61  (24h: -1.04%)
+2026-03-08 09:38:24 | INFO     | crypto_bot |   solana: $82.39  (24h: -2.32%)
+2026-03-08 09:38:24 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:39:24 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:09:24 UTC)
+2026-03-08 09:39:25 | INFO     | crypto_bot |   bitcoin: $67,042.00  (24h: -1.29%)
+2026-03-08 09:39:25 | INFO     | crypto_bot |   ethereum: $1,950.23  (24h: -1.01%)
+2026-03-08 09:39:25 | INFO     | crypto_bot |   solana: $82.41  (24h: -2.3%)
+2026-03-08 09:39:25 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:40:25 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:10:25 UTC)
+2026-03-08 09:40:26 | INFO     | crypto_bot |   bitcoin: $67,062.00  (24h: -1.26%)
+2026-03-08 09:40:26 | INFO     | crypto_bot |   ethereum: $1,951.06  (24h: -0.97%)
+2026-03-08 09:40:26 | INFO     | crypto_bot |   solana: $82.41  (24h: -2.3%)
+2026-03-08 09:40:26 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:41:26 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:11:26 UTC)
+2026-03-08 09:41:26 | INFO     | crypto_bot |   bitcoin: $67,053.00  (24h: -1.27%)
+2026-03-08 09:41:26 | INFO     | crypto_bot |   ethereum: $1,950.99  (24h: -0.93%)
+2026-03-08 09:41:26 | INFO     | crypto_bot |   solana: $82.42  (24h: -2.17%)
+2026-03-08 09:41:26 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:42:26 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:12:26 UTC)
+2026-03-08 09:42:27 | INFO     | crypto_bot |   bitcoin: $67,026.00  (24h: -1.31%)
+2026-03-08 09:42:27 | INFO     | crypto_bot |   ethereum: $1,950.62  (24h: -0.95%)
+2026-03-08 09:42:27 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.17%)
+2026-03-08 09:42:27 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:43:27 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:13:27 UTC)
+2026-03-08 09:43:28 | INFO     | crypto_bot |   bitcoin: $67,023.00  (24h: -1.31%)
+2026-03-08 09:43:28 | INFO     | crypto_bot |   ethereum: $1,950.91  (24h: -0.94%)
+2026-03-08 09:43:28 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.17%)
+2026-03-08 09:43:28 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:44:28 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:14:28 UTC)
+2026-03-08 09:44:28 | INFO     | crypto_bot |   bitcoin: $66,991.00  (24h: -1.36%)
+2026-03-08 09:44:28 | INFO     | crypto_bot |   ethereum: $1,949.57  (24h: -1.0%)
+2026-03-08 09:44:28 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:44:28 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:45:28 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:15:28 UTC)
+2026-03-08 09:45:29 | INFO     | crypto_bot |   bitcoin: $66,962.00  (24h: -1.4%)
+2026-03-08 09:45:29 | INFO     | crypto_bot |   ethereum: $1,948.97  (24h: -1.03%)
+2026-03-08 09:45:29 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.16%)
+2026-03-08 09:45:29 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:46:29 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:16:29 UTC)
+2026-03-08 09:46:30 | INFO     | crypto_bot |   bitcoin: $66,997.00  (24h: -1.41%)
+2026-03-08 09:46:30 | INFO     | crypto_bot |   ethereum: $1,949.59  (24h: -1.07%)
+2026-03-08 09:46:30 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.1%)
+2026-03-08 09:46:30 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:47:30 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:17:30 UTC)
+2026-03-08 09:47:30 | INFO     | crypto_bot |   bitcoin: $66,998.00  (24h: -1.41%)
+2026-03-08 09:47:30 | INFO     | crypto_bot |   ethereum: $1,949.63  (24h: -1.06%)
+2026-03-08 09:47:30 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.1%)
+2026-03-08 09:47:30 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:48:30 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:18:30 UTC)
+2026-03-08 09:48:31 | INFO     | crypto_bot |   bitcoin: $66,983.00  (24h: -1.43%)
+2026-03-08 09:48:31 | INFO     | crypto_bot |   ethereum: $1,949.77  (24h: -1.06%)
+2026-03-08 09:48:31 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.11%)
+2026-03-08 09:48:31 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:49:31 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:19:31 UTC)
+2026-03-08 09:49:32 | INFO     | crypto_bot |   bitcoin: $67,013.00  (24h: -1.39%)
+2026-03-08 09:49:32 | INFO     | crypto_bot |   ethereum: $1,950.42  (24h: -1.02%)
+2026-03-08 09:49:32 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.11%)
+2026-03-08 09:49:32 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:50:32 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:20:32 UTC)
+2026-03-08 09:50:32 | INFO     | crypto_bot |   bitcoin: $67,046.00  (24h: -1.34%)
+2026-03-08 09:50:32 | INFO     | crypto_bot |   ethereum: $1,951.16  (24h: -0.99%)
+2026-03-08 09:50:32 | INFO     | crypto_bot |   solana: $82.43  (24h: -2.1%)
+2026-03-08 09:50:32 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:51:32 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:21:32 UTC)
+2026-03-08 09:51:33 | INFO     | crypto_bot |   bitcoin: $67,063.00  (24h: -1.39%)
+2026-03-08 09:51:33 | INFO     | crypto_bot |   ethereum: $1,951.75  (24h: -1.08%)
+2026-03-08 09:51:33 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:51:33 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:52:33 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:22:33 UTC)
+2026-03-08 09:52:33 | INFO     | crypto_bot |   bitcoin: $67,075.00  (24h: -1.38%)
+2026-03-08 09:52:33 | INFO     | crypto_bot |   ethereum: $1,952.38  (24h: -1.05%)
+2026-03-08 09:52:33 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:52:33 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:53:33 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:23:33 UTC)
+2026-03-08 09:53:34 | INFO     | crypto_bot |   bitcoin: $67,061.00  (24h: -1.4%)
+2026-03-08 09:53:34 | INFO     | crypto_bot |   ethereum: $1,952.12  (24h: -1.06%)
+2026-03-08 09:53:34 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:53:34 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:54:34 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:24:34 UTC)
+2026-03-08 09:54:35 | INFO     | crypto_bot |   bitcoin: $67,057.00  (24h: -1.4%)
+2026-03-08 09:54:35 | INFO     | crypto_bot |   ethereum: $1,952.11  (24h: -1.06%)
+2026-03-08 09:54:35 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:54:35 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:55:35 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:25:35 UTC)
+2026-03-08 09:55:35 | INFO     | crypto_bot |   bitcoin: $67,059.00  (24h: -1.4%)
+2026-03-08 09:55:35 | INFO     | crypto_bot |   ethereum: $1,952.04  (24h: -1.06%)
+2026-03-08 09:55:35 | INFO     | crypto_bot |   solana: $82.44  (24h: -2.15%)
+2026-03-08 09:55:35 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:56:35 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:26:35 UTC)
+2026-03-08 09:56:36 | INFO     | crypto_bot |   bitcoin: $67,044.00  (24h: -1.46%)
+2026-03-08 09:56:36 | INFO     | crypto_bot |   ethereum: $1,951.84  (24h: -1.13%)
+2026-03-08 09:56:36 | INFO     | crypto_bot |   solana: $82.45  (24h: -2.19%)
+2026-03-08 09:56:36 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:57:36 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:27:36 UTC)
+2026-03-08 09:57:37 | INFO     | crypto_bot |   bitcoin: $67,033.00  (24h: -1.48%)
+2026-03-08 09:57:37 | INFO     | crypto_bot |   ethereum: $1,952.12  (24h: -1.12%)
+2026-03-08 09:57:37 | INFO     | crypto_bot |   solana: $82.45  (24h: -2.19%)
+2026-03-08 09:57:37 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:58:37 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:28:37 UTC)
+2026-03-08 09:58:37 | INFO     | crypto_bot |   bitcoin: $67,039.00  (24h: -1.47%)
+2026-03-08 09:58:37 | INFO     | crypto_bot |   ethereum: $1,952.29  (24h: -1.11%)
+2026-03-08 09:58:37 | INFO     | crypto_bot |   solana: $82.45  (24h: -2.19%)
+2026-03-08 09:58:37 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 09:59:37 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:29:37 UTC)
+2026-03-08 09:59:38 | INFO     | crypto_bot |   bitcoin: $67,033.00  (24h: -1.48%)
+2026-03-08 09:59:38 | INFO     | crypto_bot |   ethereum: $1,951.69  (24h: -1.14%)
+2026-03-08 09:59:38 | INFO     | crypto_bot |   solana: $82.46  (24h: -2.17%)
+2026-03-08 09:59:38 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:00:38 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:30:38 UTC)
+2026-03-08 10:00:39 | INFO     | crypto_bot |   bitcoin: $67,016.00  (24h: -1.5%)
+2026-03-08 10:00:39 | INFO     | crypto_bot |   ethereum: $1,950.62  (24h: -1.19%)
+2026-03-08 10:00:39 | INFO     | crypto_bot |   solana: $82.46  (24h: -2.18%)
+2026-03-08 10:00:39 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:01:39 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:31:39 UTC)
+2026-03-08 10:01:39 | INFO     | crypto_bot |   bitcoin: $67,010.00  (24h: -1.48%)
+2026-03-08 10:01:39 | INFO     | crypto_bot |   ethereum: $1,951.08  (24h: -1.17%)
+2026-03-08 10:01:39 | INFO     | crypto_bot |   solana: $82.46  (24h: -2.19%)
+2026-03-08 10:01:39 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:02:39 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:32:39 UTC)
+2026-03-08 10:02:40 | INFO     | crypto_bot |   bitcoin: $66,997.00  (24h: -1.5%)
+2026-03-08 10:02:40 | INFO     | crypto_bot |   ethereum: $1,950.29  (24h: -1.21%)
+2026-03-08 10:02:40 | INFO     | crypto_bot |   solana: $82.46  (24h: -2.19%)
+2026-03-08 10:02:40 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:03:40 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:33:40 UTC)
+2026-03-08 10:03:41 | INFO     | crypto_bot |   bitcoin: $66,993.00  (24h: -1.5%)
+2026-03-08 10:03:41 | INFO     | crypto_bot |   ethereum: $1,949.91  (24h: -1.23%)
+2026-03-08 10:03:41 | INFO     | crypto_bot |   solana: $82.45  (24h: -2.2%)
+2026-03-08 10:03:41 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:04:41 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:34:41 UTC)
+2026-03-08 10:04:42 | INFO     | crypto_bot |   bitcoin: $66,999.00  (24h: -1.49%)
+2026-03-08 10:04:42 | INFO     | crypto_bot |   ethereum: $1,950.00  (24h: -1.23%)
+2026-03-08 10:04:42 | INFO     | crypto_bot |   solana: $82.42  (24h: -2.24%)
+2026-03-08 10:04:42 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:05:42 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:35:42 UTC)
+2026-03-08 10:05:42 | INFO     | crypto_bot |   bitcoin: $67,009.00  (24h: -1.48%)
+2026-03-08 10:05:42 | INFO     | crypto_bot |   ethereum: $1,950.39  (24h: -1.21%)
+2026-03-08 10:05:42 | INFO     | crypto_bot |   solana: $82.41  (24h: -2.24%)
+2026-03-08 10:05:42 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:06:42 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:36:42 UTC)
+2026-03-08 10:06:43 | INFO     | crypto_bot |   bitcoin: $66,995.00  (24h: -1.63%)
+2026-03-08 10:06:43 | INFO     | crypto_bot |   ethereum: $1,949.76  (24h: -1.2%)
+2026-03-08 10:06:43 | INFO     | crypto_bot |   solana: $82.40  (24h: -2.27%)
+2026-03-08 10:06:43 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:07:43 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:37:43 UTC)
+2026-03-08 10:07:44 | INFO     | crypto_bot |   bitcoin: $66,961.00  (24h: -1.68%)
+2026-03-08 10:07:44 | INFO     | crypto_bot |   ethereum: $1,948.28  (24h: -1.27%)
+2026-03-08 10:07:44 | INFO     | crypto_bot |   solana: $82.38  (24h: -2.29%)
+2026-03-08 10:07:44 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:13:05 | INFO     | crypto_bot | ==================================================
+2026-03-08 10:13:05 | INFO     | crypto_bot | Crypto Price Alert Bot starting up …
+2026-03-08 10:13:05 | INFO     | crypto_bot | Tracking 3 coin(s): ['bitcoin', 'ethereum', 'solana']
+2026-03-08 10:13:05 | INFO     | crypto_bot | Check interval: 60s
+2026-03-08 10:13:05 | INFO     | crypto_bot | ==================================================
+2026-03-08 10:13:06 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:43:06 UTC)
+2026-03-08 10:13:07 | INFO     | crypto_bot |   bitcoin: $66,946.00  (24h: -1.74%)
+2026-03-08 10:13:07 | INFO     | crypto_bot |   ethereum: $1,947.10  (24h: -1.53%)
+2026-03-08 10:13:07 | INFO     | crypto_bot |   solana: $82.31  (24h: -2.38%)
+2026-03-08 10:13:07 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:14:07 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:44:07 UTC)
+2026-03-08 10:14:08 | INFO     | crypto_bot |   bitcoin: $66,939.00  (24h: -1.75%)
+2026-03-08 10:14:08 | INFO     | crypto_bot |   ethereum: $1,946.96  (24h: -1.54%)
+2026-03-08 10:14:08 | INFO     | crypto_bot |   solana: $82.31  (24h: -2.39%)
+2026-03-08 10:14:08 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:15:08 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:45:08 UTC)
+2026-03-08 10:15:08 | INFO     | crypto_bot |   bitcoin: $66,950.00  (24h: -1.74%)
+2026-03-08 10:15:08 | INFO     | crypto_bot |   ethereum: $1,947.46  (24h: -1.51%)
+2026-03-08 10:15:08 | INFO     | crypto_bot |   solana: $82.31  (24h: -2.38%)
+2026-03-08 10:15:08 | INFO     | crypto_bot | No alerts triggered this cycle.
+2026-03-08 10:16:08 | INFO     | crypto_bot | Fetching prices … (2026-03-08 04:46:08 UTC)
+2026-03-08 10:16:09 | INFO     | crypto_bot |   bitcoin: $66,954.00  (24h: -1.73%)
+2026-03-08 10:16:09 | INFO     | crypto_bot |   ethereum: $1,947.50  (24h: -1.51%)
+2026-03-08 10:16:09 | INFO     | crypto_bot |   solana: $82.30  (24h: -2.4%)
+2026-03-08 10:16:09 | INFO     | crypto_bot | No alerts triggered this cycle.
